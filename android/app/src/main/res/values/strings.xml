@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">facebookapptesting</string>
+      <string name="facebook_app_id">654108187465405</string>
+    <string name="facebook_client_token">2c29db6ebd748da63d4ea30a3385c5f4</string>
 </resources>
